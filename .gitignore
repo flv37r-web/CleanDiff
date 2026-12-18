@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Backend/dist/
+Frontend/dist/
+.env
+*.log
+repomix-output*
+.DS_Store
